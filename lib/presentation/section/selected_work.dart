@@ -24,6 +24,24 @@ class Project {
 
 const _projects = [
   Project(
+    number: '03',
+    imageUrl: 'assets/images/image3.png',
+    title: 'Edura',
+    description:
+    'A bilingual (Arabic/English) learning app with separate student '
+        'and teacher experiences: lessons, homework, exams, attendance, '
+        'chats and performance analytics.',
+    tags: [
+      'Flutter',
+      'Supabase',
+      'Firebase',
+      'Cubit',
+      'get_it + injectable',
+    ],
+    liveUrl: 'https://github.com/ZeyadSobhy03/edura',
+    githubUrl: 'https://github.com/ZeyadSobhy03/edura',
+  ),
+  Project(
     number: '01',
     imageUrl: 'assets/images/image1.png',
     title: 'HR Management System',
