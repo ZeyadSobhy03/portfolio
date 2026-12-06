@@ -24,7 +24,7 @@ class Project {
 
 const _projects = [
   Project(
-    number: '03',
+    number: '01',
     imageUrl: 'assets/images/image3.png',
     title: 'Edura',
     description:
@@ -42,7 +42,7 @@ const _projects = [
     githubUrl: 'https://github.com/ZeyadSobhy03/edura',
   ),
   Project(
-    number: '01',
+    number: '02',
     imageUrl: 'assets/images/image1.png',
     title: 'HR Management System',
     description:
@@ -61,7 +61,7 @@ const _projects = [
   ),
   Project(
     imageUrl: 'assets/images/image2.png',
-    number: '02',
+    number: '03',
     title: 'Bills System',
     description:
         'Sales invoicing with live totals, linked discounts, saved drafts '
