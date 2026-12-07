@@ -62,8 +62,8 @@ const _projects = [
     ],
     liveUrl: 'https://zeyadsobhy03.github.io/Bills-SRS/',
     githubUrl: 'https://github.com/ZeyadSobhy03/Bills-SRS',
-    desktopUrl: 'https://drive.google.com/file/d/1cXmFVYSbmAsKdbQdKEoFSMMfRhKLASER/view?usp=sharing',
-    mobileUrl: 'https://drive.google.com/file/d/1L3W-m6IFGyQIc3dhU-sfAfpeS4rbNrqu/view?usp=sharing'
+    desktopUrl: 'https://drive.google.com/file/d/1svgUXK2Lb5WwlawHr3sHACLNeU1au5ft/view?usp=sharing',
+    mobileUrl: 'https://drive.google.com/file/d/1kXI0gc9i855auac_fmPleLUWXetW9Nbr/view?usp=sharing'
   ),
   Project(
     number: '03',
