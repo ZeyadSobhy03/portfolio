@@ -4,13 +4,11 @@ import 'package:portfolio/presentation/section/contact.dart';
 import 'package:portfolio/presentation/section/education.dart';
 import 'package:portfolio/presentation/section/hero_card.dart';
 import 'package:portfolio/presentation/section/selected_work.dart';
-import 'package:portfolio/presentation/section/what_i_do.dart';
 
 class PortfolioScreen extends StatelessWidget {
   const PortfolioScreen({super.key});
 
   static const _bg = Color(0xFFFAF9F5);
-  static const _ink = Color(0xFF1F2430);
   static const _muted = Color(0xFF5F6677);
 
   static const _skills = [
@@ -54,7 +52,7 @@ class PortfolioScreen extends StatelessWidget {
               ),
               SelectedWork(),
               const SizedBox(height: 20,),
-              WhatIDo(),
+            //  WhatIDo(),
               const SizedBox(height: 20),
               Education(),
               const SizedBox(height: 20),
@@ -77,9 +75,8 @@ class _Section extends StatelessWidget {
 
   const _Section({
     required this.child,
-    this.top = 0,
     this.bottom = 0,
-  });
+  }) : top = 0;
 
   @override
   Widget build(BuildContext context) {

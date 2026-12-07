@@ -10,6 +10,8 @@ class Project {
   final String? liveUrl;
   final String imageUrl;
   final String? githubUrl;
+  final String? desktopUrl;
+  final String? mobileUrl;
 
   const Project({
     required this.number,
@@ -18,31 +20,14 @@ class Project {
     required this.tags,
     this.liveUrl,
     this.githubUrl,
-    required this.imageUrl,
+    required this.imageUrl, this.desktopUrl, this.mobileUrl,
   });
 }
 
 const _projects = [
+
   Project(
     number: '01',
-    imageUrl: 'assets/images/image3.png',
-    title: 'Edura',
-    description:
-    'A bilingual (Arabic/English) learning app with separate student '
-        'and teacher experiences: lessons, homework, exams, attendance, '
-        'chats and performance analytics.',
-    tags: [
-      'Flutter',
-      'Supabase',
-      'Firebase',
-      'Cubit',
-      'get_it + injectable',
-    ],
-    liveUrl: 'https://github.com/ZeyadSobhy03/edura',
-    githubUrl: 'https://github.com/ZeyadSobhy03/edura',
-  ),
-  Project(
-    number: '02',
     imageUrl: 'assets/images/image1.png',
     title: 'HR Management System',
     description:
@@ -56,12 +41,14 @@ const _projects = [
       'Bloc',
       'Edge Functions',
     ],
-    liveUrl: 'https://github.com/ZeyadSobhy03/hr_project/releases/tag/v1.0.0',
+    liveUrl: 'https://zeyadsobhy03.github.io/hr_project/',
     githubUrl: 'https://github.com/ZeyadSobhy03/hr_project',
+    desktopUrl: 'https://drive.google.com/file/d/1PfIU0kl5-1Yj2Jt-p7br754MycznOVAb/view?usp=sharing',
+    mobileUrl: 'https://drive.google.com/file/d/1dwIQTIHqRNeQ_C5EAQ0jYGP5HQYdreRR/view?usp=sharing'
   ),
   Project(
     imageUrl: 'assets/images/image2.png',
-    number: '03',
+    number: '02',
     title: 'Bills System',
     description:
         'Sales invoicing with live totals, linked discounts, saved drafts '
@@ -73,8 +60,28 @@ const _projects = [
       'Cubit',
       'Clean Architecture',
     ],
-    liveUrl: 'https://github.com/ZeyadSobhy03/Bills-SRS/releases/tag/V1.0.0',
+    liveUrl: 'https://zeyadsobhy03.github.io/Bills-SRS/',
     githubUrl: 'https://github.com/ZeyadSobhy03/Bills-SRS',
+    desktopUrl: 'https://drive.google.com/file/d/1cXmFVYSbmAsKdbQdKEoFSMMfRhKLASER/view?usp=sharing',
+    mobileUrl: 'https://drive.google.com/file/d/1L3W-m6IFGyQIc3dhU-sfAfpeS4rbNrqu/view?usp=sharing'
+  ),
+  Project(
+    number: '03',
+    imageUrl: 'assets/images/image3.png',
+    title: 'Edura',
+    description:
+    'A learning app with separate student '
+        'and teacher experiences: lessons, homework, exams, attendance, '
+        'chats and performance analytics.',
+    tags: [
+      'Flutter',
+      'Supabase',
+      'Firebase',
+      'Cubit',
+      'get_it + injectable',
+    ],
+    liveUrl: 'https://github.com/ZeyadSobhy03/edura',
+    githubUrl: 'https://github.com/ZeyadSobhy03/edura',
   ),
 ];
 
@@ -207,6 +214,10 @@ class ProjectCard extends StatelessWidget {
                       _LinkText('Live demo', project.liveUrl!),
                     if (project.githubUrl != null)
                       _LinkText('GitHub', project.githubUrl!),
+                    if(project.desktopUrl != null)
+                      _LinkText('Desktop View ', project.desktopUrl!),
+                    if(project.mobileUrl != null)
+                      _LinkText('Mobile View', project.mobileUrl!),
                   ],
                 ),
               ],
