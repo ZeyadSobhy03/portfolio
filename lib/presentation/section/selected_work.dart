@@ -82,6 +82,42 @@ const _projects = [
     ],
     liveUrl: 'https://github.com/ZeyadSobhy03/edura',
     githubUrl: 'https://github.com/ZeyadSobhy03/edura',
+    mobileUrl: 'https://drive.google.com/file/d/19UxXDxDHNQ2Gkw1Qdt3tdNvnXjVsxD-A/view?usp=sharing'
+  ),
+  Project(
+    number: '04',
+    imageUrl: 'assets/images/image4.png',
+    title: 'Islami',
+    description:
+    'An Arabic-first app for daily worship: Quran, hadith, azkar, '
+        'tasbeeh, radio, prayer times and Qibla direction.',
+    tags: ['Flutter', 'Dart', 'Audio', 'Notifications', 'Local Storage'],
+    githubUrl: 'https://github.com/ZeyadSobhy03/islami'
+     ,mobileUrl: 'https://drive.google.com/file/d/18o2B1MV7rk6e9gdiwVKzHhxU1q5lnDH-/view?usp=sharing'
+  ),
+  Project(
+    number: '05',
+    imageUrl: 'assets/images/image5.png',
+    title: 'Eventaly',
+    description:
+    'Discover and manage events with category filters, map locations '
+        'and favorites, in Arabic and English with light and dark themes.',
+    tags: ['Flutter', 'Firebase Auth', 'Cloud Firestore', 'Provider', 'Google Maps'],
+    githubUrl: 'https://github.com/ZeyadSobhy03/eventaly',
+    mobileUrl: 'https://drive.google.com/file/d/16mUDRYCMH8H9FQUXGA7MVgGdXL3yCM8N/view?usp=sharing'
+  ),
+  Project(
+    number: '06',
+    imageUrl: 'assets/images/image6.png',
+    title: 'LifeLink',
+    mobileUrl :'https://drive.google.com/file/d/1Sy15NNEN9x60dY86UPwtN8YzfrESyo8C/view?usp=sharing',
+    description:
+    'A bilingual blood donation app with donor, hospital and admin roles: '
+        'urgent requests, appointment QR codes, rewards and analytics.',
+    tags: ['Flutter', 'Cubit', 'REST API', 'Firebase', 'Google Maps'],
+    githubUrl: 'https://github.com/ZeyadSobhy03/blood_donation_app',
+
+
   ),
 ];
 

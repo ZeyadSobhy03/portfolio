@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:portfolio/presentation/section/hero_card.dart';
-
 class _Fact {
   final String label;
   final String value;
@@ -11,7 +10,9 @@ class _Fact {
 const _facts = [
   _Fact('LOCATION', 'Sadat City, Menoufia, Egypt'),
   _Fact('FOCUS', 'Flutter Web & Mobile'),
-  _Fact('BACKEND', 'Supabase & PostgreSQL'),
+  _Fact('BACKEND', 'Supabase, Firebase & PostgreSQL'),
+  _Fact('STATE MANAGEMENT', 'Bloc, Cubit & Provider'),
+  _Fact('ARCHITECTURE', 'Clean Architecture'),
   _Fact('LANGUAGES', 'Arabic & English'),
 ];
 
@@ -48,33 +49,21 @@ class AboutMe extends StatelessWidget {
                 const SizedBox(height: 20),
 
                 const Text(
-                  "I'm a Flutter Developer passionate about building "
-                      "cross-platform applications for web and mobile. "
-                      "I focus on creating clean, maintainable code and "
-                      "developing practical solutions using Flutter, Dart, "
-                      "and modern backend technologies.",
-                  style: TextStyle(
-                    color: _muted,
-                    fontSize: 15,
-                    height: 1.6,
-                  ),
+                  "I'm a Flutter developer who builds web and mobile apps "
+                      "with clean, maintainable code. My projects include an HR "
+                      "management system, a sales invoicing app and a bilingual "
+                      "blood donation app.",
+                  style: TextStyle(color: _muted, fontSize: 15, height: 1.6),
                 ),
 
                 const SizedBox(height: 16),
 
                 const Text(
-                  "I enjoy working on real-world projects, solving "
-                      "problems, and continuously improving my development "
-                      "skills. I'm particularly interested in software "
-                      "architecture, backend integration, and building "
-                      "scalable applications. Currently, I'm looking for "
-                      "opportunities to grow as a Flutter Developer and "
-                      "contribute to meaningful projects.",
-                  style: TextStyle(
-                    color: _muted,
-                    fontSize: 15,
-                    height: 1.6,
-                  ),
+                  "I enjoy the parts behind the screen: software architecture, "
+                      "database rules and backend integration. I'm looking for a "
+                      "Flutter developer role where I can keep growing and build "
+                      "products people rely on.",
+                  style: TextStyle(color: _muted, fontSize: 15, height: 1.6),
                 ),
 
                 const SizedBox(height: 24),
@@ -137,6 +126,7 @@ class _PhotoFrame extends StatelessWidget {
         child: Image.asset(
           'assets/images/photo.jpg',
           fit: BoxFit.cover,
+          semanticLabel: 'My profile photo',
         ),
       ),
     );
