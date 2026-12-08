@@ -8,7 +8,7 @@ class _Fact {
 }
 
 const _facts = [
-  _Fact('LOCATION', 'Sadat City, Menoufia, Egypt'),
+  _Fact('LOCATION', 'Cairo, Egypt'),
   _Fact('FOCUS', 'Flutter Web & Mobile'),
   _Fact('BACKEND', 'Supabase, Firebase & PostgreSQL'),
   _Fact('STATE MANAGEMENT', 'Bloc, Cubit & Provider'),
